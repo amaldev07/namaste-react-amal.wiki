@@ -28,6 +28,9 @@ Try to change the react and react-dom and see the error in colsole
 
 Ans : **It will replace** with what ever code i am rendering to this root from app.js - **Not Appended**
 ![image](https://github.com/user-attachments/assets/b0b0e0bf-bc3e-4c31-85c2-41bfecae5387)
+
+***
+
 * React is a library -  not a framework
 
 
