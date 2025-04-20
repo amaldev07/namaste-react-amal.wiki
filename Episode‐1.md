@@ -20,7 +20,9 @@ use the 3rd element in React.createElement as array
 
 Ans : Yes
 Try to change the react and react-dom and see the error in colsole
-------------------------------------------------------------------------------------
+
+***
+
 *** If i put a h1 tag inside root div - what will happen**
 ![image](https://github.com/user-attachments/assets/3ab05412-5e44-4cd7-9c84-c2fe74ae86f3)
 
